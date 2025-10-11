@@ -60,13 +60,16 @@ This project demonstrates mastery of layout structuring, responsiveness, and int
 
 - **HTML5**
 - **CSS3 (Flexbox + Media Queries)**
-- _(Optional)_ Font Awesome / Google Fonts (if used in your project)
+- Font Awesome / Google Fonts (if used in your project)
 
 ---
 
 ## ⚙️ How to Run Locally
 
 1. Clone this repository:
-   ```bash
-   git clone https://github.com/yourusername/alx_html_css.git
+
+   git clone https://github.com/sotuffour1/alx_html_css.git
+
+   ```
+
    ```
