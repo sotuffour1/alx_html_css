@@ -160,10 +160,19 @@
 }
 .our-results {
     text-align: center;
-    color: #333;
-    padding: 60px 20px;
-    background-color: #f8f8f8;
+    color: white;
+    padding: 100px 20px;
+    background-image: linear-gradient(
+        rgba(0, 0, 0, 0.6),
+        rgba(0, 0, 0, 0.6)
+      ),
+      url("headphones_hero_2.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
   }
+  
+
   
 .our-results h2 {
     font-size: 2em;
